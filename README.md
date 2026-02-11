@@ -12,6 +12,13 @@ Saya memiliki keterampilan dalam keterampilan Analisis data denagn prodi yang me
 saya juga memiliki keterampilan dalam pengembang web dengan pengalaman dalam megembangkan web baik dalam web statis maupun web dinamis
  -[web sekolah MIS NW mantadulu](https://ultimatewebsite.site/).
 
+ <p align="left">
+<a href="https://github.com/Sofyanahmad911">
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=penuliscode&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
+  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=penuliscode&layout=compact&theme=algolia"/>
+</a>
+</p>
+
 Jika kamu tertarik untuk berkenalan denganku, silakan ikuti akun [Linkedin](https://www.linkedin.com/in//) ku ya.
 
 <!--
